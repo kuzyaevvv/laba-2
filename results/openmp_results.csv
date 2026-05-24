@@ -1,0 +1,6 @@
+size,threads,cores,time_ms,task_volume,verification
+200,1,1,56,16000000,True
+400,1,1,430,128000000,True
+800,1,1,3142,1024000000,True
+1200,1,1,10633,3456000000,True
+1600,1,1,26417,8192000000,True
